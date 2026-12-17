@@ -190,7 +190,7 @@ const Login = () => {
 
                 {/* Redirect Notice */}
                 {location.state?.from && (
-                    <div className="mb-6 p-4 bg-blue-50 border border-blue-200 rounded-xl flex items-center gap-3 text-blue-700 text-sm">
+                    <div className="mb-6 p-4 bg-green-50 border border-green-200 rounded-xl flex items-center gap-3 text-green-700 text-sm">
                         <AlertCircle className="w-5 h-5 flex-shrink-0" />
                         Please sign in to access <span className="font-semibold">{location.state.from.pathname}</span>
                     </div>

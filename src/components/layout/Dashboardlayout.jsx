@@ -42,9 +42,9 @@ const DashboardLayout = ({ children, roleConfig, navItems, recentActivity = [] }
                     }`}
             >
                 {/* Logo */}
-                <div className="h-16 flex items-center px-6 border-b border-green-900/50 shrink-0">
+                <div className="h-16 flex items-center px-6 border-b border-blue-900/50 shrink-0">
                     <Link to="/" className="flex items-center gap-2">
-                        <div className="w-8 h-8 bg-green-500 rounded flex items-center justify-center">
+                        <div className="w-8 h-8 bg-blue-500 rounded flex items-center justify-center">
                             <TrendingUp className="w-5 h-5 text-white" />
                         </div>
                         <span className="text-xl font-bold tracking-tight text-white">TransferHub</span>
@@ -52,13 +52,13 @@ const DashboardLayout = ({ children, roleConfig, navItems, recentActivity = [] }
                 </div>
 
                 {/* Role Badge */}
-                <div className="p-4 border-b border-green-900/50 shrink-0">
-                    <div className="flex items-center gap-3 px-3 py-2 bg-[#081f15] rounded-lg border border-green-900/50">
-                        <div className={`p-1.5 rounded-md bg-green-900/50 text-green-400`}>
+                <div className="p-4 border-b border-blue-900/50 shrink-0">
+                    <div className="flex items-center gap-3 px-3 py-2 bg-[#081f15] rounded-lg border border-blue-900/50">
+                        <div className={`p-1.5 rounded-md bg-blue-900/50 text-blue-400`}>
                             {roleConfig.icon}
                         </div>
                         <div>
-                            <p className="text-[10px] text-green-500 font-semibold uppercase tracking-wider">Role</p>
+                            <p className="text-[10px] text-blue-500 font-semibold uppercase tracking-wider">Role</p>
                             <p className="text-sm font-bold text-white">{roleConfig.label}</p>
                         </div>
                     </div>
@@ -71,8 +71,8 @@ const DashboardLayout = ({ children, roleConfig, navItems, recentActivity = [] }
                             key={item.id}
                             onClick={() => handleNavClick(item)}
                             className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors text-sm font-medium ${!item.path && window.location.pathname === '/dashboard' && item.id === 'overview'
-                                    ? 'bg-green-800/50 text-green-300'
-                                    : 'text-gray-300 hover:bg-green-900/50 hover:text-white'
+                                ? 'bg-blue-800/50 text-blue-300'
+                                : 'text-gray-300 hover:bg-blue-900/50 hover:text-white'
                                 }`}
                         >
                             {item.icon}
@@ -82,7 +82,7 @@ const DashboardLayout = ({ children, roleConfig, navItems, recentActivity = [] }
                 </nav>
 
                 {/* Bottom Actions */}
-                <div className="p-4 border-t border-green-900/50 space-y-1 shrink-0 bg-[#0a2e1f]">
+                <div className="p-4 border-t border-blue-900/50 space-y-1 shrink-0 bg-[#0a2e1f]">
                     <button
                         onClick={() => handleNavClick({ path: '/settings' })}
                         className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:bg-green-900/50 hover:text-white transition-colors"
